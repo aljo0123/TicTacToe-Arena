@@ -1,0 +1,2 @@
+assets/marketing/mit/recordings/*.mp4 filter=lfs diff=lfs merge=lfs -text
+assets/marketing/mit/*.mp4 filter=lfs diff=lfs merge=lfs -text

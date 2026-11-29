@@ -49,3 +49,6 @@ secrets.*
 Thumbs.db
 *.log
 npm-debug.log*
+
+# Keep the requested editable architecture companion render
+!docs/architecture.png
